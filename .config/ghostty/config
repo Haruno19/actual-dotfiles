@@ -19,6 +19,6 @@ font-size = 13
 keybind = ctrl+opt+enter=ignore
 
 background-blur = macos-glass-regular
-background-opacity = 0.9
+background-opacity = 0.85
 
 shell-integration-features = sudo,ssh-terminfo,ssh-env

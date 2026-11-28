@@ -8,10 +8,13 @@
       "left": 2
     }
   },
+  "display": {
+    "separator": " "
+  },
   "modules": [
     {
       "type": "users",
-      "key": "who",
+      "key": "who ",
       "format": "{name}",
       "keyColor": "yellow"
     },
@@ -23,13 +26,13 @@
     },
     {
       "type": "os",
-      "key": "os",
+      "key": "os  ",
       "format": "{3}",
       "keyColor": "yellow"
     },
     {
       "type": "cpu",
-      "key": "cpu",
+      "key": "cpu ",
       "format": "{1}",
       "keyColor": "yellow"
     },

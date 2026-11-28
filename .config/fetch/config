@@ -1,0 +1,19 @@
+# fetch config — mirrors ~/.config/fastfetch/config.jsonc
+# https://github.com/areofyl/fetch/blob/main/docs/configuration.md
+
+show_title=1
+
+host
+uptime
+os
+kernel
+cpu
+gpu
+memory
+packages
+shell
+terminal
+colors
+
+# appearance (fastfetch keyColor: yellow)
+label_color=yellow

@@ -1,0 +1,22 @@
+// Kuri configuration. JSON5: comments, unquoted keys and trailing commas are fine.
+// Kuri rewrites this file when you change models from the app; comments are not kept.
+{
+  defaultModel: "ollama/qwen3.5:2b",
+  generateTitles: false,
+  providers: {
+    anthropic: {
+      format: "anthropic-messages",
+      apiKey: "keychain:anthropic",
+      models: [{ id: "claude-haiku-5-5", contextWindow: 1000000 }],
+    },
+    ollama: {
+      format: "open-responses",
+      baseURL: "http://localhost:11434/v1",
+      models: [
+        { id: "qwen3.5:2b", contextWindow: 262144 },
+        { id: "ternary-bonsai-2.5:27b-q2_0", contextWindow: 32000 },
+        { id: "inkling-2-mini:ud-q2_k_xl", contextWindow: 32000 },
+      ],
+    },
+  },
+}

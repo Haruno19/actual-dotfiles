@@ -59,6 +59,15 @@ source ~/.zsh/plugins/zsh-shift-select/zsh-shift-select.plugin.zsh
 #*** MACOS SETTINGS ***#
 # defaults write -g NSConvolutionOverride1 -float 10
 # defaults write -g NSSplitViewItemSidebarDefaultsToFloatingAppearance -bool false
+# Toolbar scroll edge effect ("scroll pocket"), tested on macOS 27.2 (2026-11-09).
+# The hard blur band is already the default for AppKit toolbars. No key forces it
+# over an app that asks for .soft (SwiftUI's automatic style resolves to soft).
+# Undocumented: try per app first (com.apple.<app> instead of -g), relaunch the app, undo with `defaults delete`.
+# defaults write -g NSScrollPocketUseOpaqueHardPockets -bool true     # solid opaque bar, no blur; also overrides .soft
+# defaults write -g NSScrollPocketThinFilmUsesBlurFill -bool false    # darker tinted band, less blur
+# defaults write -g NSScrollPocketEnabled -bool false                 # no edge effect: content shows sharp under the toolbar
+# defaults write -g MPV8 -bool false                                  # older pre-27 material pipeline; changes more than toolbars
+# No visible effect: NSScrollPocketStyle, HardPocketEnabled, MPV8FlagExplicitSoftPockets
 
 #*** FUNCTIONS ***#
 

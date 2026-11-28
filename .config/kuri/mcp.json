@@ -1,0 +1,9 @@
+// MCP servers. Same "mcpServers" shape as other MCP clients, plus two Kuri keys:
+//   enabled: false            keep a server declared but disconnected
+//   tools: { "name": "allow" | "ask" | "deny" }   per-tool policy, "*" globs allowed
+{
+  mcpServers: {
+    // example: { command: "uvx", args: ["some-mcp-server"] },
+    // remote:  { url: "https://example.com/mcp", headers: { Authorization: "keychain:remote-mcp" } },
+  },
+}

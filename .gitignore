@@ -48,3 +48,9 @@
 
 # SSH host config (server addresses, usernames)
 .ssh/config
+
+#kuri 
+.config/kuri/sandbox/*
+.config/kuri/scratch/*
+.config/kuri/*.lock
+.config/kuri/*.sqlite*

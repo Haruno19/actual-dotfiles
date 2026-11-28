@@ -62,19 +62,10 @@
   "chat.detectParticipant.enabled": false,
   "git.openRepositoryInParentFolders": "always",
   "workbench.iconTheme": "icons",
-  "mssql.connectionGroups": [
-    {
-      "name": "ROOT",
-      "id": "ROOT"
-    },
-    {
-      "name": "Redix",
-      "color": "#0F5BC5",
-      "id": "cbeb9f1e-0bd6-45e5-b0c9-3fd1406511b4",
-      "parentId": "ROOT"
-    }
-  ],
-  "mssql.showChangelogOnUpdate": false,
+
+  "armls.externalDiagnostics.clang.path": "/usr/bin/clang",
+  "armls.externalDiagnostics.clang.args": ["--target=arm64-apple-macos"],
+  
   "workbench.experimental.modernUI": true,
   "workbench.colorTheme": "Everforest Higure",
   "claudeCode.hideOnboarding": true,
