@@ -10,9 +10,14 @@ macos-icon = custom-style
 macos-icon-frame = beige
 macos-icon-screen-color = 1e1e1e
 macos-icon-ghost-color = ffffff
-window-title-font-family = Osaka-Mono
+window-title-font-family = Menlo
 
-font-family = Osaka-Mono
+font-family = JetBrains Mono
+# Route only the Japanese ranges (CJK symbols/kana, kanji, fullwidth forms) to
+# BIZ UDMincho; everything else stays JetBrains Mono. Deterministic per codepoint
+# (unlike the implicit system fallback, which mixed Hiragino Sans for kanji with
+# BIZ UDMincho for kana). All CJK glyphs are full-width, so they align in grid.
+font-codepoint-map = U+3000-U+30FF,U+4E00-U+9FFF,U+FF00-U+FFEF=BIZ UDMincho
 font-size = 13
 
 keybind = ctrl+opt+enter=ignore
