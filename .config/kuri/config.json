@@ -18,5 +18,12 @@
         { id: "inkling-2-mini:ud-q2_k_xl", contextWindow: 32000 },
       ],
     },
+    navi: {
+      format: "open-responses",
+      baseURL: "http://navi.local:11434/v1",
+      models: [
+        { id: "thinkingmachines/inkling-2-mini-sq10", contextWindow: 32000 },
+      ],
+    },
   },
 }
