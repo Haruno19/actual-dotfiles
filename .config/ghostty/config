@@ -17,9 +17,11 @@ font-size = 13
 
 keybind = ctrl+opt+enter=ignore
 
-# Undo / redo in terminal editors (nano: M-U / M-E). Global to all terminal apps.
+# Undo / redo / cut-line in terminal editors (nano: M-U / M-E / ^K).
+# Global to all terminal apps.
 keybind = cmd+z=text:\x1bu
 keybind = cmd+shift+z=text:\x1be
+keybind = cmd+x=text:\x0b
 
 background-blur = macos-glass-regular
 background-opacity = 0.85
