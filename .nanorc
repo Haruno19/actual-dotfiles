@@ -1,0 +1,9 @@
+include "/opt/homebrew/share/nano/*.nanorc"
+
+set tabsize 4
+
+# Option+arrows = move by word (ghostty sends M-b / M-f for Option+Left/Right).
+# Overrides nano's default M-b/M-f = search backward/forward.
+# (Option+Backspace already deletes a word left by default, so needs no bind.)
+bind M-B prevword main
+bind M-F nextword main
