@@ -1,7 +1,10 @@
 # dotfiles
 
-<img width="1512" height="982" alt="Screenshot 2026-11-01 at 22 07 38" src="https://github.com/user-attachments/assets/364551a8-a102-417e-ab6b-85c23a6bcf6a" />
+<p align="center">
+<img width="46%" alt="Screenshot 2026-12-07 at 20 43 40 (2)" src="https://github.com/user-attachments/assets/02934f4a-8786-4e8e-b2c7-d36cd10fc86e" />
 
+<img width="46%" alt="Screenshot 2026-11-01 at 22 07 38" src="https://github.com/user-attachments/assets/364551a8-a102-417e-ab6b-85c23a6bcf6a" />
+</p>
 
 macOS dotfiles, managed with [GNU Stow](https://www.gnu.org/software/stow/).
 The repo lives at `~/dotfiles` and its contents are symlinked into `~` via `stow .`.
