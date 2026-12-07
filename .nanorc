@@ -1,6 +1,8 @@
 include "/opt/homebrew/share/nano/*.nanorc"
 
 set tabsize 4
+set linenumbers
+set numbercolor italic,grey,normal   # dim italic numbers on the normal bg
 
 # Option+arrows = move by word (ghostty sends M-b / M-f for Option+Left/Right).
 # Overrides nano's default M-b/M-f = search backward/forward.
