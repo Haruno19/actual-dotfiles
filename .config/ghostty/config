@@ -5,7 +5,6 @@ bold-is-bright = false
 window-height = 21
 window-width = 82
 
-title = " "
 macos-titlebar-style = tabs
 macos-icon = custom-style
 macos-icon-frame = beige
@@ -17,6 +16,10 @@ font-family = Osaka-Mono
 font-size = 13
 
 keybind = ctrl+opt+enter=ignore
+
+# Undo / redo in terminal editors (nano: M-U / M-E). Global to all terminal apps.
+keybind = cmd+z=text:\x1bu
+keybind = cmd+shift+z=text:\x1be
 
 background-blur = macos-glass-regular
 background-opacity = 0.85
